@@ -1,0 +1,6 @@
+apiVersion: v2
+name: fitness-tracker
+description: Fitness Tracker Helm Chart
+type: application
+version: 1.0.0
+appVersion: "1.0.0"

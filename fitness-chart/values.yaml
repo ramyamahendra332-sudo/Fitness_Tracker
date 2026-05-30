@@ -1,0 +1,9 @@
+app:
+  image:
+    repository: YOUR_DOCKERHUB_USERNAME/fitness-tracker
+    tag: "1.0.0"
+  replicas: 2
+
+mongodb:
+  image: mongo:7-jammy
+  storageSize: 5Gi
